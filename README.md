@@ -1,0 +1,2 @@
+# website-stok-barang
+web
